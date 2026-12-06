@@ -62,3 +62,7 @@ Feel free to fork, improve, or report issues on GitHub.
 ---
 
 **Enjoy Bangla typing on macOS!**
+
+---
+
+Built by **[Sharif Ahammed](https://sharif.bd/)** (nuxrif), software engineer from Dhaka, Bangladesh.
